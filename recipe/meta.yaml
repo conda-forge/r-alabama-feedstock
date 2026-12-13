@@ -3,7 +3,7 @@
 
 package:
   name: r-alabama
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fad845617a59f67233f6e7a9355fcace4c1d2c12f750acd1de39bc7d0705d7cc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
